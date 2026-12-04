@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 /* # Desafio Classificador de nível de Herói
 
 **O Que deve ser utilizado**
@@ -60,3 +61,4 @@ let herois = [
     }
     console.log("O herói de nome " + heroi.nome + " está no nivel " + nivel)
  }
+
